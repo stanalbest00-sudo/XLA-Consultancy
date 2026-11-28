@@ -30,8 +30,9 @@ Open the previews directly from `handoff/`. They use relative paths and work off
 
 1. **Done:** discovery brief, image plan, homepage preview and Services preview.
 2. **Now:** Stan and the client review the headline, imagery and the three owner routes, then record approval or edits.
-3. **Next design work:** How We Work, About XLA and Contact.
-4. **Approval gate:** do not start production setup, connect the enquiry form, configure hosting or DNS, or launch until Stan records the client's acceptance of the design. Hosting and form providers are confirmed with Stan at that point. Vendor names are deliberately left open.
+3. **Done (design):** full five-page site design in `site/` (Home, Services, How We Work, About XLA, Contact). Edit `site/src/layout.html` and `site/src/pages/*.html`, then run `python3 site/build.py` to regenerate `site/*.html`. Do not hand-edit the built pages. The enquiry form validates and shows feedback but sends nothing (no endpoint until approval). Phone, email and WhatsApp come from the old card and are still unverified.
+4. **Later, to discuss:** advanced features.
+5. **Approval gate:** do not start production setup, connect the enquiry form, configure hosting or DNS, or launch until Stan records the client's acceptance of the design. Hosting and form providers are confirmed with Stan at that point. Vendor names are deliberately left open.
 
 ## Rules to follow
 
