@@ -31,8 +31,9 @@ Open the previews directly from `handoff/`. They use relative paths and work off
 1. **Done:** discovery brief, image plan, homepage preview and Services preview.
 2. **Now:** Stan and the client review the headline, imagery and the three owner routes, then record approval or edits.
 3. **Done (design):** full five-page site design in `site/` (Home, Services, How We Work, About XLA, Contact). Edit `site/src/layout.html` and `site/src/pages/*.html`, then run `python3 site/build.py` to regenerate `site/*.html`. Do not hand-edit the built pages. The enquiry form validates and shows feedback but sends nothing (no endpoint until approval). Phone, email and WhatsApp come from the old card and are still unverified.
-4. **Later, to discuss:** advanced features.
-5. **Approval gate:** do not start production setup, connect the enquiry form, configure hosting or DNS, or launch until Stan records the client's acceptance of the design. Hosting and form providers are confirmed with Stan at that point. Vendor names are deliberately left open.
+4. **Client preview (live):** https://xla-consultancy-stanalbest00-sudos-projects.vercel.app on Vercel project `xla-consultancy` (team `stanalbest00-sudos-projects`). Public, no login, hidden from search engines (`site/vercel.json` sends `X-Robots-Tag: noindex`). Its purpose is client review only, not a launch. Redeploy by running `python3 site/build.py`, then uploading `site/` (without `src/` and `build.py`) to the project. An older project, `xla-consultancy-stage-1`, is separate and untouched.
+5. **Later, to discuss:** advanced features.
+6. **Approval gate:** do not start production setup, connect the enquiry form, configure hosting or DNS, or launch until Stan records the client's acceptance of the design. Hosting and form providers are confirmed with Stan at that point. Vendor names are deliberately left open.
 
 ## Rules to follow
 
