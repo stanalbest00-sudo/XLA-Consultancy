@@ -40,7 +40,7 @@ Open the previews directly from `handoff/`. They use relative paths and work off
 - **Hero:** keep the full-width house image (picture 4, `plan-to-handover.jpg`) with the small logo at top left, and the tagline and consultation action along the lower edge.
 - **Consultation links** lead to information about the free consultation.
 - **Picture numbering** follows Stan's upload order (`original-uploads/project-pictures/1–7`). Placements are set out in `WEBSITE_DIRECTION.md`.
-- **Unverified contact details:** the old business card (`original-uploads/business-card/`) shows +248 2 729 096 and xla.consultancy@yahoo.com. Test both and confirm WhatsApp before publishing any phone, email or WhatsApp link.
+- **Unverified contact details:** the old business card (`original-uploads/business-card/`) shows +248 2 546838 and xla.consultancy@yahoo.com. Test both and confirm WhatsApp before publishing any phone, email or WhatsApp link.
 - **Old card services:** the card lists Bill of Quantities, Contract Agreement, Property Evaluation, Project Supervision and Procurement Management. The owner must reconfirm these, procurement in particular. Do not reuse them as public service names without approval.
 - **Permissions:** confirm web-use permission for every image and any identifiable person before publication. Use the scenes as service illustrations, not as specific project credits.
 - **Public copy limits:** leave out fee percentages, standard contract terms, termination promises, unverified credentials, the founder's family story and the FIDIC or contractor-advance example until each is approved. Use "valuation" only for a confirmed formal market valuation service.
