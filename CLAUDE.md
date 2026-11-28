@@ -35,6 +35,12 @@ Open the previews directly from `handoff/`. They use relative paths and work off
 5. **Later, to discuss:** advanced features.
 6. **Approval gate:** do not start production setup, connect the enquiry form, configure hosting or DNS, or launch until Stan records the client's acceptance of the design. Hosting and form providers are confirmed with Stan at that point. Vendor names are deliberately left open.
 
+## Brand assets (`brand/`)
+
+- `brand/xla-logo.svg`: logo traced to clean vector from the high-resolution intermediate. Rebuild with `python3 brand/trace_logo.py`.
+- `brand/business-card/`: print-ready business card. `xla-business-card-print.pdf` is vector, 2 pages (front, back), 90 x 55 mm with 3 mm bleed and embedded Montserrat. `xla-business-card-preview.png` is a stacked preview. Rebuild with `python3 brand/business-card/build_card.py`. Colours are RGB; the printer converts to CMYK. The card still lists the old five services and the email, both unconfirmed.
+- `brand/fonts/`: Montserrat (SIL OFL) used for print.
+
 ## Rules to follow
 
 - **Logo:** use `handoff/preview-assets/xla-logo-transparent.png` as the current website logo.
